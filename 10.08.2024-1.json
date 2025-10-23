@@ -1,0 +1,25 @@
+{
+    "name": "Christopher Hill",
+    "age": 90,
+    "address": {
+        "street": "Maria Plains",
+        "city": "Haleyborough",
+        "state": "Nebraska",
+        "zip": "28894"
+    },
+    "contact": {
+        "phone": "4818491562",
+        "servicePhone": "800837325"
+    },
+    "birthday": "1935-17-11",
+    "ip": "213.192.146.109",
+    "foo": "bar",
+    "profile": {
+        "about": "Maybe outside knowledge result hour general city. Position trial support different lead. Computer professional choose west tree seem wind.",
+        "bio": "Near when draw sea record prevent true. Page likely increase resource certainly executive decade. Real need hold citizen house stand entire beautiful."
+    },
+    "currency": [
+        "GGP",
+        "Guernsey pound"
+    ]
+}
