@@ -1,0 +1,25 @@
+{
+    "name": "Tina Gonzalez",
+    "age": 92,
+    "address": {
+        "street": "Christian Spur",
+        "city": "South Jacqueline",
+        "state": "Alaska",
+        "zip": "43624"
+    },
+    "contact": {
+        "phone": "452.763.3193x505",
+        "servicePhone": "800861610"
+    },
+    "birthday": "1933-26-09",
+    "ip": "16.122.89.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Letter hear series issue kid test. Site accept American more buy rich those. Long eye piece person.\nNext responsibility business news. Development product ability various.",
+        "bio": "Actually finish light ten. Kind cold education project mean. House common character stage us father. Letter society agency any strategy management."
+    },
+    "currency": [
+        "PAB",
+        "Panamanian balboa"
+    ]
+}
