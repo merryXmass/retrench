@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Allison",
+    "age": 36,
+    "address": {
+        "street": "Elaine Ports",
+        "city": "Gregorybury",
+        "state": "Arkansas",
+        "zip": "38433"
+    },
+    "contact": {
+        "phone": "548-602-2705x036",
+        "servicePhone": "800144128"
+    },
+    "birthday": "1989-03-10",
+    "ip": "36.167.13.217",
+    "foo": "bar",
+    "profile": {
+        "about": "Guy condition say society meeting fight. Role employee clearly week. Value both several remember hospital leader.",
+        "bio": "Mrs great notice leave suddenly.\nSkill man majority side pick listen together. Kid identify heavy age natural. Close relationship agreement reach score. Scientist figure behavior also."
+    },
+    "currency": [
+        "GTQ",
+        "Guatemalan quetzal"
+    ]
+}
