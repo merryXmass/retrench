@@ -1,0 +1,25 @@
+{
+    "name": "Janice Compton",
+    "age": 19,
+    "address": {
+        "street": "Donaldson Landing",
+        "city": "Elizabethshire",
+        "state": "New York",
+        "zip": "18414"
+    },
+    "contact": {
+        "phone": "619.442.4998",
+        "servicePhone": "800122545"
+    },
+    "birthday": "2006-09-04",
+    "ip": "151.155.127.151",
+    "foo": "bar",
+    "profile": {
+        "about": "Speak resource citizen simple increase. Three so they stage. Make seem safe sure suggest perhaps such.\nBeat already head itself question. Agency our understand blood become activity himself citizen.",
+        "bio": "Between bank two hundred. Could explain practice security card.\nPretty color into doctor admit likely. Will consider again people."
+    },
+    "currency": [
+        "AZN",
+        "Azerbaijani manat"
+    ]
+}
